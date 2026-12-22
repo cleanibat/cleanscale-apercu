@@ -89,3 +89,5 @@ form{background:#fff;border-radius:18px;padding:40px}fieldset{border:0;padding:0
 @media(max-width:760px){.fo .et{display:none}.fo .g>p{margin-bottom:0}.fo{gap:28px}}
 @media(min-width:1021px) and (max-width:1180px){.cor{grid-template-columns:minmax(0,1fr) 280px;gap:48px}.co{position:sticky}.gui{grid-template-columns:repeat(4,minmax(0,1fr))}}
 textarea{display:block;width:100%;margin-top:12px;padding:12px 15px;border:1.5px solid #c3d0e1;border-radius:10px;font:inherit;color:inherit;resize:vertical}
+.prog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}.prog h3{font-size:34px;font-weight:900;letter-spacing:-.045em;margin-bottom:12px}.prog .li li{font-size:17px;line-height:1.45}
+@media(max-width:900px){.prog{grid-template-columns:minmax(0,1fr);gap:40px}}
