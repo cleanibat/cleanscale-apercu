@@ -85,3 +85,5 @@ form{background:#fff;border-radius:18px;padding:40px}fieldset{border:0;padding:0
 @media(max-width:460px){.gui{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .pied .bas:first-child{padding-top:0;border:0}
+.pg img[src*="perche-tuiles"]{object-position:50% 0}
+@media(max-width:760px){.fo .et{display:none}.fo .g>p{margin-bottom:0}.fo{gap:28px}}
